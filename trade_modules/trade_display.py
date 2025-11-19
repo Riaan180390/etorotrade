@@ -155,6 +155,7 @@ class DisplayFormatter:
 
         if action_type == "buy_opportunities":
             return [
+                "ticker",
                 "price",
                 "market_cap",
                 "pe_ratio",
@@ -163,9 +164,9 @@ class DisplayFormatter:
                 "confidence_score",
             ]
         elif action_type == "sell_opportunities":
-            return ["price", "market_cap", "expected_return", "exret", "confidence_score", "action"]
+            return ["ticker", "price", "market_cap", "expected_return", "exret", "confidence_score", "action"]
         elif action_type == "hold_opportunities":
-            return ["price", "dividend_yield", "pe_ratio", "expected_return", "confidence_score"]
+            return ["ticker", "price", "dividend_yield", "pe_ratio", "expected_return", "confidence_score"]
 
         return base_columns
 
